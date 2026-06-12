@@ -1,0 +1,26 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "A Brief Git Manual"
+  author: "Lingyun Zhang"
+  date: today
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - setup.qmd
+    - big_ideas.qmd
+    - one_user.qmd
+    - multiple_users.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+
+
+
